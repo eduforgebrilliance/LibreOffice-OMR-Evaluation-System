@@ -56,4 +56,4 @@ Developed by Prashanth Satri.
 
 ## License
 
-Specify the license under which this project is shared.
+MIT license.
